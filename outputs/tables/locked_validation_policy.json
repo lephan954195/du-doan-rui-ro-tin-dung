@@ -1,0 +1,32 @@
+{
+  "application_only": {
+    "model": "XGBoost",
+    "threshold": 0.6262168288230896,
+    "validation_policy": {
+      "threshold": 0.6262168288230896,
+      "review_rate": 0.1999374217772215,
+      "TP": 858,
+      "FP": 420,
+      "FN": 550,
+      "TN": 4564,
+      "precision": 0.6713615023474179,
+      "recall": 0.609375,
+      "F1": 0.6388682055100521
+    }
+  },
+  "plus_grade_and_price": {
+    "model": "XGBoost",
+    "threshold": 0.6787464022636414,
+    "validation_policy": {
+      "threshold": 0.6787464022636414,
+      "review_rate": 0.19962453066332916,
+      "TP": 1000,
+      "FP": 276,
+      "FN": 408,
+      "TN": 4708,
+      "precision": 0.7836990595611285,
+      "recall": 0.7102272727272727,
+      "F1": 0.7451564828614009
+    }
+  }
+}

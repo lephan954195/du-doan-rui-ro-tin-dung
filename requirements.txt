@@ -1,0 +1,8 @@
+# Reproduction environment: Python 3.12
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+xgboost==3.4.1
+jupyterlab>=4,<5
+# TreeSHAP uses XGBoost's pred_contribs; no extra shap package required.

@@ -1,0 +1,11 @@
+data/*
+!data/README.md
+/credit_risk_dataset.csv
+.env
+.env.*
+!.env.example
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store

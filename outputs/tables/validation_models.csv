@@ -1,0 +1,7 @@
+scenario,model,AP,ROC_AUC
+application_only,XGBoost,0.7227983235131065,0.8650285316421641
+application_only,Random Forest,0.6855106771734062,0.8398267923263535
+application_only,Logistic Regression,0.5977181276869099,0.8044409724755581
+plus_grade_and_price,XGBoost,0.8143176680628839,0.9118863602163286
+plus_grade_and_price,Random Forest,0.7865750091084163,0.9005241488672844
+plus_grade_and_price,Logistic Regression,0.6977956867725955,0.8663745291751787

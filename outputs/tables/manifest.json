@@ -1,0 +1,22 @@
+{
+  "dataset_url": "https://www.kaggle.com/api/v1/datasets/download/laotse/credit-risk-dataset",
+  "csv_sha256": "ce3c6d2167717bf1627d1c0c81cbccd28323cd4aa7b96d542599366d5ff6aac8",
+  "seed": 42,
+  "review_cap_validation": 0.2,
+  "audit": {
+    "raw": 32581,
+    "exact_duplicates_removed": 165,
+    "invalid_removed": 7,
+    "ambiguous_predictor_rows_removed": 0,
+    "colliding_base_feature_rows_removed": 451,
+    "remaining": 31958
+  },
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "xgboost": "3.4.1"
+  }
+}

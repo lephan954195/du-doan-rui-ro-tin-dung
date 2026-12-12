@@ -1,0 +1,8 @@
+,mean_abs_SHAP_log_odds
+log_person_income,0.6977162
+loan_percent_income,0.6025295
+loan_intent,0.4345234
+cb_person_default_on_file,0.32516497
+log_loan_amnt,0.20452923
+person_emp_length,0.18408917
+cb_person_cred_hist_length,0.05605022
